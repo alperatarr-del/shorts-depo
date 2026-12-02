@@ -26,33 +26,37 @@ def silences(audio, noise="-35dB", d=0.22):
     en = [float(x) for x in re.findall(r"silence_end: ([\d.]+)", out)]
     return list(zip(st, en))
 
-def align(audio, sents):
-    """Her cümlenin başlangıç zamanı. Sessizlikleri, karakter oranına göre beklenen yerlere en yakın olacak şekilde seçer."""
-    D = dur(audio)
-    sil = silences(audio)
-    # baştaki/sondaki sessizliği ayır
+def align(audio, sents, w=4.0):
+    """Cümle başlangıçları: sessizlik adayları arasından dinamik programlama ile en iyi N-1 sınır."""
+    D = dur(audio); sil = silences(audio, d=0.18)
     lead = sil[0][1] if sil and sil[0][0] < 0.05 else 0.0
-    inner = [(a, b) for a, b in sil if a > 0.05 and b < D - 0.05]
     tail = D
     for a, b in sil:
         if b >= D - 0.05: tail = a
-    L = [len(s) + 6 for s in sents]
-    tot = sum(L); acc = 0; exp = []
-    for l in L[:-1]:
-        acc += l; exp.append(lead + (tail - lead) * acc / tot)
-    mids = [((a + b) / 2, a, b) for a, b in inner]
-    starts = [lead]; used = set(); last = lead
-    for e in exp:
-        best = None
-        for i, (m, a, b) in enumerate(mids):
-            if i in used or m <= last + 0.4: continue
-            score = abs(m - e) - min(b - a, 1.2) * 1.5
-            if best is None or score < best[0]: best = (score, i)
-        if best is None or abs(mids[best[1]][0] - e) > 6:
-            t = max(e, last + 0.5)
-        else:
-            used.add(best[1]); m, a, b = mids[best[1]]; t = b - 0.08
-        starts.append(t); last = t
+    C = [((a + b) / 2, b - a, b) for a, b in sil if a > lead + 0.1 and b < tail - 0.05]
+    N = len(sents); L = [len(x) + 3 for x in sents]; r = (tail - lead) / sum(L)
+    M = len(C); INF = 1e18
+    if M < N - 1: raise SystemExit(f"yetersiz sessizlik {M} < {N-1}")
+    def cost(k, p, q):
+        e = L[k] * r; return ((q - p) - e) ** 2 / e
+    dp = [[INF] * M for _ in range(N - 1)]; bk = [[-1] * M for _ in range(N - 1)]
+    for j in range(M): dp[0][j] = cost(0, lead, C[j][0]) - w * min(C[j][1], 1.0)
+    for i in range(1, N - 1):
+        best = INF; bj = -1
+        for j in range(i, M):
+            # dp[i][j] = min_{j'<j} dp[i-1][j'] + cost(i, C[j'], C[j])
+            m = INF; mj = -1
+            for jp in range(i - 1, j):
+                v = dp[i - 1][jp]
+                if v >= INF: continue
+                v += cost(i, C[jp][0], C[j][0])
+                if v < m: m = v; mj = jp
+            dp[i][j] = m - w * min(C[j][1], 1.0); bk[i][j] = mj
+    last = min(range(M), key=lambda j: dp[N - 2][j] + cost(N - 1, C[j][0], tail) if dp[N - 2][j] < INF else INF)
+    idx = [last]
+    for i in range(N - 2, 0, -1): idx.append(bk[i][idx[-1]])
+    idx.reverse()
+    starts = [lead] + [C[j][2] - 0.08 for j in idx]
     return starts, tail, D
 
 # ---------- görsel üretimi ----------

@@ -106,7 +106,7 @@ def build(idx, s):
             if e > HOOK_END + 0.05: sub.append((max(t, HOOK_END), e, c))
             t = e
     for j, (a, b, c) in enumerate(sub):
-        ov.append(png_text(c.replace("i","İ").replace("ı","I").upper(), 84, (255, 255, 255), TOP + PH + 190, font=FB, stroke=8, path=f"seg/{key}_s{j}.png")); en.append((a, b))
+        ov.append(png_text(c.replace("i","İ").replace("ı","I").upper().replace("CHRİSTİE","CHRISTIE"), 84, (255, 255, 255), TOP + PH + 190, font=FB, stroke=8, path=f"seg/{key}_s{j}.png")); en.append((a, b))
     inp = ["-i", f"seg/{key}_body.mp4"]
     for o_ in ov: inp += ["-i", o_]
     fc = []; prev = "0:v"
