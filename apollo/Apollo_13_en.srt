@@ -1,0 +1,308 @@
+1
+00:00:00,000 --> 00:00:02,296
+April 13, 1970.
+
+2
+00:00:02,396 --> 00:00:07,469
+Three astronauts are heading for the Moon, three hundred and thirty thousand kilometres from Earth.
+
+3
+00:00:07,569 --> 00:00:12,841
+They have just made a live television broadcast, but no network aired it.
+
+4
+00:00:12,941 --> 00:00:15,874
+Space travel was already considered routine.
+
+5
+00:00:15,974 --> 00:00:19,156
+Shortly afterwards, a bang was heard on board.
+
+6
+00:00:19,256 --> 00:00:20,752
+Warning lights came on.
+
+7
+00:00:20,852 --> 00:00:24,060
+And then came the sentence that would go down in history:
+
+8
+00:00:24,160 --> 00:00:26,520
+Houston, we've had a problem.
+
+9
+00:00:26,620 --> 00:00:29,096
+This is the story of Apollo 13.
+
+10
+00:00:29,196 --> 00:00:39,226
+Three men who went to the Moon but never set foot on it, and their four-day fight to get home.
+
+11
+00:00:39,326 --> 00:00:43,113
+Apollo 13 lifted off on April 11, 1970.
+
+12
+00:00:43,213 --> 00:00:44,750
+The commander was Jim Lovell.
+
+13
+00:00:44,850 --> 00:00:47,912
+With him were Fred Haise and Jack Swigert.
+
+14
+00:00:48,012 --> 00:00:51,348
+But Swigert was not originally meant to be on this flight.
+
+15
+00:00:51,448 --> 00:00:56,960
+Three days before launch, it emerged that the prime pilot, Ken Mattingly, might have caught German measles.
+
+16
+00:00:57,060 --> 00:01:00,564
+NASA took no chances and removed Mattingly from the crew.
+
+17
+00:01:00,664 --> 00:01:02,330
+Mattingly never got sick.
+
+18
+00:01:02,430 --> 00:01:07,388
+But with that decision, one of the most important men in this story stayed on the ground.
+
+19
+00:01:07,488 --> 00:01:14,053
+Fifty-six hours into the flight, Houston asked Swigert to turn on the stirring fans in the oxygen tanks.
+
+20
+00:01:14,153 --> 00:01:15,252
+It was a routine task.
+
+21
+00:01:15,352 --> 00:01:17,011
+Swigert flipped the switch.
+
+22
+00:01:17,111 --> 00:01:19,587
+A few seconds later, the ship shook.
+
+23
+00:01:19,687 --> 00:01:24,759
+A little later, Lovell looked out of the window and saw gas venting into space.
+
+24
+00:01:24,859 --> 00:01:26,931
+It was the ship's oxygen.
+
+25
+00:01:27,031 --> 00:01:31,973
+One of the two oxygen tanks was completely empty, and the other was draining fast.
+
+26
+00:01:32,073 --> 00:01:35,942
+The fuel cells that produced electricity were shutting down one by one.
+
+27
+00:01:36,042 --> 00:01:38,510
+The Moon landing was called off at that moment.
+
+28
+00:01:38,610 --> 00:01:40,236
+Now there was only one question:
+
+29
+00:01:40,336 --> 00:01:43,313
+Could these three men make it home alive?
+
+30
+00:01:43,413 --> 00:01:45,459
+The command ship Odyssey was dying.
+
+31
+00:01:45,559 --> 00:01:48,143
+But there was a smaller craft attached to it:
+
+32
+00:01:48,243 --> 00:01:50,904
+Aquarius, built to land on the Moon.
+
+33
+00:01:51,004 --> 00:01:54,842
+Aquarius was designed to keep two people alive for two days.
+
+34
+00:01:54,942 --> 00:01:58,362
+Now it had to keep three people alive for four days.
+
+35
+00:01:58,462 --> 00:02:03,640
+The three astronauts began using the craft meant to land them on the Moon as a lifeboat.
+
+36
+00:02:03,740 --> 00:02:08,625
+They shut Odyssey down completely to save the last batteries they would need for re-entry.
+
+37
+00:02:08,725 --> 00:02:11,739
+With the heaters off, the cabin became ice cold.
+
+38
+00:02:11,839 --> 00:02:13,902
+Water droplets formed on the walls.
+
+39
+00:02:14,002 --> 00:02:19,812
+The astronauts also had to ration water, because water was also used to cool the equipment.
+
+40
+00:02:19,912 --> 00:02:22,640
+Then a more insidious danger appeared.
+
+41
+00:02:22,740 --> 00:02:27,647
+The carbon dioxide in three people's breath could not be cleared by filters made for two.
+
+42
+00:02:27,747 --> 00:02:31,199
+There were spare filters in the command ship, but they were square.
+
+43
+00:02:31,299 --> 00:02:34,104
+The socket in Aquarius was round.
+
+44
+00:02:34,204 --> 00:02:38,016
+Engineers in Houston dumped everything on board onto a table:
+
+45
+00:02:38,116 --> 00:02:42,448
+plastic bags, a flight card, hoses and duct tape.
+
+46
+00:02:42,548 --> 00:02:46,328
+They built a box and described it step by step over the radio.
+
+47
+00:02:46,428 --> 00:02:50,605
+The astronauts built the same thing, and the carbon dioxide began to fall.
+
+48
+00:02:50,705 --> 00:02:54,255
+To get back, they had to swing around the Moon.
+
+49
+00:02:54,355 --> 00:02:57,281
+Behind the Moon, radio contact was lost.
+
+50
+00:02:57,381 --> 00:03:02,742
+In those minutes, Apollo 13 travelled more than four hundred thousand kilometres from Earth.
+
+51
+00:03:02,842 --> 00:03:05,999
+No human had ever been so far from Earth.
+
+52
+00:03:06,099 --> 00:03:08,746
+That record still belongs to them today.
+
+53
+00:03:08,846 --> 00:03:14,112
+When they came out from behind the Moon, they fired the engine and shortened the way home.
+
+54
+00:03:14,212 --> 00:03:19,164
+In the final hours of the return, they jettisoned the service module where the explosion had happened.
+
+55
+00:03:19,264 --> 00:03:22,196
+As it drifted away, they saw for the first time what had happened.
+
+56
+00:03:22,296 --> 00:03:24,625
+One side of the ship was completely gone.
+
+57
+00:03:24,725 --> 00:03:27,985
+A four-metre panel had been blown off by the explosion.
+
+58
+00:03:28,085 --> 00:03:32,352
+Lovell said over the radio that an entire side of the ship was missing.
+
+59
+00:03:32,452 --> 00:03:35,952
+No one knew whether the heat shield had been damaged.
+
+60
+00:03:36,052 --> 00:03:39,612
+If it had, they would burn up on re-entry.
+
+61
+00:03:39,712 --> 00:03:43,686
+On April 17, 1970, Odyssey entered the atmosphere.
+
+62
+00:03:43,786 --> 00:03:46,906
+Radio contact was always lost at this point.
+
+63
+00:03:47,006 --> 00:03:50,334
+But this time the silence lasted longer than expected.
+
+64
+00:03:50,434 --> 00:03:53,749
+For four minutes, no one in Houston spoke.
+
+65
+00:03:53,849 --> 00:03:56,053
+Then Swigert's voice came through.
+
+66
+00:03:56,153 --> 00:04:00,214
+A few minutes later, three parachutes opened over the Pacific.
+
+67
+00:04:00,314 --> 00:04:03,914
+The astronauts were taken aboard the USS Iwo Jima.
+
+68
+00:04:04,014 --> 00:04:08,352
+The world, which had watched holding its breath, greeted the return with applause.
+
+69
+00:04:08,452 --> 00:04:09,938
+So what had happened?
+
+70
+00:04:10,038 --> 00:04:18,156
+Years earlier, during a test, the safety switches of the heater inside the oxygen tank had melted and the wiring insulation was damaged.
+
+71
+00:04:18,256 --> 00:04:19,737
+No one noticed.
+
+72
+00:04:19,837 --> 00:04:24,539
+When Swigert turned on the stirrer, the bare wires sparked.
+
+73
+00:04:24,639 --> 00:04:28,984
+Jim Lovell never flew to space again and never walked on the Moon.
+
+74
+00:04:29,084 --> 00:04:32,964
+NASA remembered the mission as a successful failure.
+
+75
+00:04:33,064 --> 00:04:35,243
+Who do you think was the greatest hero?
+
+76
+00:04:35,343 --> 00:04:39,903
+The three men in space, or the people on the ground who brought them home?
+
+77
+00:04:40,003 --> 00:04:41,308
+Tell us in the comments.
+

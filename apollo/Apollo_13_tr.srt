@@ -1,0 +1,308 @@
+1
+00:00:00,000 --> 00:00:02,296
+13 Nisan 1970.
+
+2
+00:00:02,396 --> 00:00:07,469
+Üç astronot, Dünya'dan üç yüz otuz bin kilometre uzakta, Ay'a doğru gidiyor.
+
+3
+00:00:07,569 --> 00:00:12,841
+Az önce televizyon için canlı yayın yaptılar ama hiçbir kanal bu yayını göstermedi.
+
+4
+00:00:12,941 --> 00:00:15,874
+Uzay yolculuğu artık sıradan sayılıyordu.
+
+5
+00:00:15,974 --> 00:00:19,156
+Kısa bir süre sonra gemide bir patlama sesi duyuldu.
+
+6
+00:00:19,256 --> 00:00:20,752
+Uyarı ışıkları yandı.
+
+7
+00:00:20,852 --> 00:00:24,060
+Ve telsizden tarihe geçecek o cümle geldi:
+
+8
+00:00:24,160 --> 00:00:26,520
+Houston, bir sorunumuz var.
+
+9
+00:00:26,620 --> 00:00:29,096
+Bu, Apollo 13'ün hikâyesi.
+
+10
+00:00:29,196 --> 00:00:39,226
+Ay'a gidip Ay'a hiç ayak basamayan üç adamın, eve dönmek için verdiği dört günlük mücadele.
+
+11
+00:00:39,326 --> 00:00:43,113
+Apollo 13, 11 Nisan 1970'te havalandı.
+
+12
+00:00:43,213 --> 00:00:44,750
+Komutan Jim Lovell'dı.
+
+13
+00:00:44,850 --> 00:00:47,912
+Yanında Fred Haise ve Jack Swigert vardı.
+
+14
+00:00:48,012 --> 00:00:51,348
+Ama Swigert aslında bu uçuşun astronotu değildi.
+
+15
+00:00:51,448 --> 00:00:56,960
+Uçuşa üç gün kala, asıl pilot Ken Mattingly'nin kızamıkçık kapmış olabileceği anlaşıldı.
+
+16
+00:00:57,060 --> 00:01:00,564
+NASA risk almadı ve Mattingly'yi kadrodan çıkardı.
+
+17
+00:01:00,664 --> 00:01:02,330
+Mattingly hiç hastalanmadı.
+
+18
+00:01:02,430 --> 00:01:07,388
+Ama o kararla, bu hikâyenin en önemli adamlarından biri yerde kaldı.
+
+19
+00:01:07,488 --> 00:01:14,053
+Uçuşun elli altıncı saatinde Houston, Swigert'ten oksijen tanklarındaki karıştırıcıları açmasını istedi.
+
+20
+00:01:14,153 --> 00:01:15,252
+Rutin bir işti.
+
+21
+00:01:15,352 --> 00:01:17,011
+Swigert düğmeye bastı.
+
+22
+00:01:17,111 --> 00:01:19,587
+Birkaç saniye sonra gemi sarsıldı.
+
+23
+00:01:19,687 --> 00:01:24,759
+Bir süre sonra Lovell pencereden baktığında uzaya bir gazın püskürdüğünü gördü.
+
+24
+00:01:24,859 --> 00:01:26,931
+Bu, geminin oksijeniydi.
+
+25
+00:01:27,031 --> 00:01:31,973
+İki oksijen tankından biri tamamen boşalmıştı, diğeri hızla eriyordu.
+
+26
+00:01:32,073 --> 00:01:35,942
+Elektriği üreten yakıt hücreleri de birer birer duruyordu.
+
+27
+00:01:36,042 --> 00:01:38,510
+Ay'a iniş o anda iptal edildi.
+
+28
+00:01:38,610 --> 00:01:40,236
+Artık tek soru vardı:
+
+29
+00:01:40,336 --> 00:01:43,313
+Bu üç adam eve canlı dönebilir mi?
+
+30
+00:01:43,413 --> 00:01:45,459
+Ana gemi Odyssey ölüyordu.
+
+31
+00:01:45,559 --> 00:01:48,143
+Ama ona bağlı küçük bir araç daha vardı:
+
+32
+00:01:48,243 --> 00:01:50,904
+Ay'a inmek için yapılmış Aquarius.
+
+33
+00:01:51,004 --> 00:01:54,842
+Aquarius iki kişiyi iki gün yaşatmak için tasarlanmıştı.
+
+34
+00:01:54,942 --> 00:01:58,362
+Şimdi üç kişiyi dört gün yaşatması gerekiyordu.
+
+35
+00:01:58,462 --> 00:02:03,640
+Üç astronot, Ay'a inecekleri aracı cankurtaran sandalı olarak kullanmaya başladı.
+
+36
+00:02:03,740 --> 00:02:08,625
+Odyssey'i, dönüşte lazım olacak son pilleri korumak için tamamen kapattılar.
+
+37
+00:02:08,725 --> 00:02:11,739
+Isıtıcılar kapatılınca kabin buz gibi oldu.
+
+38
+00:02:11,839 --> 00:02:13,902
+Duvarlarda su damlaları birikti.
+
+39
+00:02:14,002 --> 00:02:19,812
+Astronotlar suyu da kısmak zorundaydı, çünkü su aynı zamanda cihazları soğutuyordu.
+
+40
+00:02:19,912 --> 00:02:22,640
+Sonra daha sinsi bir tehlike ortaya çıktı.
+
+41
+00:02:22,740 --> 00:02:27,647
+Üç kişinin nefesindeki karbondioksit, iki kişilik filtrelerle temizlenemiyordu.
+
+42
+00:02:27,747 --> 00:02:31,199
+Ana gemide yedek filtre vardı ama onlar kareydi.
+
+43
+00:02:31,299 --> 00:02:34,104
+Aquarius'taki yuva ise yuvarlaktı.
+
+44
+00:02:34,204 --> 00:02:38,016
+Houston'daki mühendisler, gemide ne varsa onu masaya döktü:
+
+45
+00:02:38,116 --> 00:02:42,448
+plastik poşetler, bir uçuş kartı, hortumlar ve koli bandı.
+
+46
+00:02:42,548 --> 00:02:46,328
+Bir kutu yaptılar ve telsizden adım adım tarif ettiler.
+
+47
+00:02:46,428 --> 00:02:50,605
+Astronotlar aynısını yaptı ve karbondioksit düşmeye başladı.
+
+48
+00:02:50,705 --> 00:02:54,255
+Geri dönmek için Ay'ın etrafından dolanmaları gerekiyordu.
+
+49
+00:02:54,355 --> 00:02:57,281
+Ay'ın arkasındayken telsiz bağlantısı kesildi.
+
+50
+00:02:57,381 --> 00:03:02,742
+O dakikalarda Apollo 13, Dünya'dan dört yüz bin kilometreden fazla uzaklaştı.
+
+51
+00:03:02,842 --> 00:03:05,999
+Hiçbir insan Dünya'dan bu kadar uzağa gitmemişti.
+
+52
+00:03:06,099 --> 00:03:08,746
+Bu rekor bugün hâlâ onlarda.
+
+53
+00:03:08,846 --> 00:03:14,112
+Ay'ın arkasından çıktıklarında motoru yaktılar ve Dünya'ya dönüş yolunu kısalttılar.
+
+54
+00:03:14,212 --> 00:03:19,164
+Dönüşün son saatlerinde patlamanın olduğu servis modülünü geminden ayırdılar.
+
+55
+00:03:19,264 --> 00:03:22,196
+Uzaklaşırken ilk kez ne olduğunu gördüler.
+
+56
+00:03:22,296 --> 00:03:24,625
+Geminin bir yanı tamamen yoktu.
+
+57
+00:03:24,725 --> 00:03:27,985
+Dört metrelik bir panel patlamayla kopup gitmişti.
+
+58
+00:03:28,085 --> 00:03:32,352
+Lovell telsizden, geminin bütün bir yanının eksik olduğunu söyledi.
+
+59
+00:03:32,452 --> 00:03:35,952
+Isı kalkanının zarar görüp görmediğini kimse bilmiyordu.
+
+60
+00:03:36,052 --> 00:03:39,612
+Eğer görmüşse, atmosfere girerken yanacaklardı.
+
+61
+00:03:39,712 --> 00:03:43,686
+17 Nisan 1970'te Odyssey atmosfere girdi.
+
+62
+00:03:43,786 --> 00:03:46,906
+Bu sırada telsiz bağlantısı her zaman kesilirdi.
+
+63
+00:03:47,006 --> 00:03:50,334
+Ama bu sefer sessizlik beklenenden uzun sürdü.
+
+64
+00:03:50,434 --> 00:03:53,749
+Dört dakika boyunca Houston'da kimse konuşmadı.
+
+65
+00:03:53,849 --> 00:03:56,053
+Sonra Swigert'in sesi geldi.
+
+66
+00:03:56,153 --> 00:04:00,214
+Birkaç dakika sonra üç paraşüt Pasifik'in üzerinde açıldı.
+
+67
+00:04:00,314 --> 00:04:03,914
+Astronotlar USS Iwo Jima gemisine alındı.
+
+68
+00:04:04,014 --> 00:04:08,352
+Dünya, nefesini tutarak izlediği bu dönüşü alkışlarla karşıladı.
+
+69
+00:04:08,452 --> 00:04:09,938
+Peki ne olmuştu?
+
+70
+00:04:10,038 --> 00:04:18,156
+Yıllar önce yapılan bir testte oksijen tankının içindeki ısıtıcının güvenlik anahtarları erimiş, kabloların yalıtımı zarar görmüştü.
+
+71
+00:04:18,256 --> 00:04:19,737
+Kimse fark etmedi.
+
+72
+00:04:19,837 --> 00:04:24,539
+Swigert karıştırıcıyı açtığında çıplak kalan kablolar kıvılcım çıkardı.
+
+73
+00:04:24,639 --> 00:04:28,984
+Jim Lovell bir daha uzaya gitmedi ve Ay'a hiç ayak basamadı.
+
+74
+00:04:29,084 --> 00:04:32,964
+NASA bu görevi başarılı bir başarısızlık diye andı.
+
+75
+00:04:33,064 --> 00:04:35,243
+Sence en büyük kahraman kimdi?
+
+76
+00:04:35,343 --> 00:04:39,903
+Uzaydaki üç adam mı, yoksa onları yerden eve getiren insanlar mı?
+
+77
+00:04:40,003 --> 00:04:41,308
+Yorumlara yaz.
+
