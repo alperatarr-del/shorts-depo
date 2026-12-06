@@ -16,7 +16,7 @@ PLANS = {
  "short2_mattingly": [(0, "foto", 1, "Lovell, Mattingly, Haise · NASA", {"crop": (1100, 300, 2900, 2300)}), (1, "foto", 2, "Haise, Lovell, Mattingly · NASA", {}),
                       (2, "foto", 20, "Ken Mattingly, Görev Kontrol'de · NASA", {}), (3, "foto", 16, "Apollo 13 ekibi, Aquarius'ta · NASA", {})],
  "short3_rekor": [(0, "foto", 9, "Ay yüzeyi · NASA", {}), (1, "foto", 22, "Apollo 13 · NASA", {}),
-                  (2, "foto", 1, "Apollo 13 ekibi · NASA", {}), (3, "foto", 26, "Pasifik'e iniş · 17 Nisan 1970 · NASA", {})],
+                  (2, "foto", 28, "Lovell, Haise, Swigert · USS Iwo Jima · NASA", {}), (3, "foto", 26, "Pasifik'e iniş · 17 Nisan 1970 · NASA", {})],
  "short4_sessizlik": [(0, "foto", 25, "Odyssey iniyor · 17 Nisan 1970 · NASA", {}), (1, "foto", 10, "Görev Kontrol · NASA", {}),
                       (2, "foto", 21, "Görev Kontrol · NASA", {}), (3, "foto", 35, "Görev Kontrol · Steve Jurvetson, CC BY 2.0", {}),
                       (4, "foto", 26, "Pasifik'e iniş · 17 Nisan 1970 · NASA", {})],
