@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8">
+<title>SouLBaD</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="apple-mobile-web-app-title" content="SouLBaD">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#0c4a50">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" href="icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bangers&family=Rubik:wght@400;600&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#0c4a50;--deep:#083339;--sand:#f6e7c8;--ink:#fffaf0;--red:#e8372c;--soft:#b9d6d3}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Rubik,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Bangers,Impact,sans-serif;font-weight:400;line-height:1.08;margin:0;letter-spacing:.01em}
+button,a.k{font:600 16px/1.2 Rubik,system-ui,sans-serif;color:inherit;border:0;cursor:pointer;text-decoration:none;min-height:44px;-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:3px solid var(--sand);outline-offset:3px}
+main,.in{max-width:720px;margin:auto;padding-inline:16px}
+p{margin:0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+main{padding-top:env(safe-area-inset-top)}</style></head><body>
+<style>
+#top{display:grid;grid-template-columns:minmax(0,40%) minmax(0,1fr);gap:16px;align-items:end;padding-block:20px 16px}
+#v{width:100%;aspect-ratio:9/16;border-radius:14px;background:var(--deep);display:block;object-fit:cover}
+#t{font-size:clamp(30px,8.4vw,48px);overflow-wrap:break-word}
+#w{color:var(--soft);margin-bottom:8px;font-weight:600}
+#n{font-size:14px;margin-top:10px;color:var(--sand)}
+#say{color:var(--soft);font-size:14px;margin-top:10px}
+</style>
+<main>
+<section id="top"><video id="v" controls playsinline preload="none"></video>
+<div><p id="w">Yükleniyor</p><h1 id="t">Sıradaki Short</h1><p id="n"></p><p id="say"></p></div></section>
+<style>
+#save{width:100%;background:var(--red);color:#fff;border-radius:14px;padding:17px;font-size:18px;position:relative;overflow:hidden}
+#save i{position:absolute;inset:0 auto 0 0;width:0;background:#0003}#save span{position:relative}
+.g{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.g a{display:grid;justify-items:center;align-content:center;gap:7px;padding:14px 2px 12px;border-radius:14px;background:var(--sand);color:#0b2f33;font-size:13px;min-height:88px}
+.g svg{width:30px;height:30px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.g small{font-size:13px;font-weight:400}
+.d button{background:none;border:2px solid #ffffff55;border-radius:12px;font-size:13px;padding:6px 2px}
+.d button[aria-pressed=true]{background:var(--ink);color:#0b2f33;border-color:var(--ink)}
+.d span{display:grid;place-items:center;text-align:center;font-size:13px;color:var(--soft)}
+h2{font-size:26px;margin:26px 0 10px}
+.d{margin-top:8px}
+#m{min-height:24px;margin-top:10px;color:var(--sand);font-size:15px}
+</style>
+<button id="save"><i></i><span>1. Videoyu telefona kaydet</span></button>
+<h2>2. Nereye yükleyeceksin?</h2>
+<div class="g" id="go"></div>
+<div class="g d" id="ok"></div>
+<p id="m" role="status">Düğmeye basınca yazı da kopyalanır. Uygulamada yapıştırman yeter.</p>
+<p style="font-size:14px;color:var(--soft)">TikTok açılmazsa kırmızı düğmeye bas, açılan pencerede TikTok simgesini seç.</p>
+<style>
+#box{background:var(--deep);border-radius:14px;padding:14px;margin-top:14px}
+#x{width:100%;height:240px;background:none;border:0;color:var(--ink);font:16px/1.45 Rubik,sans-serif;resize:none;padding:0;display:block}
+#cp{background:#ffffff22;border-radius:12px;padding:12px 18px;width:100%;margin-top:10px}
+</style>
+<div id="box"><label for="x" style="position:absolute;clip-path:inset(50%)">Açıklama yazısı</label><textarea id="x" readonly></textarea><button id="cp">Yazıyı kopyala</button></div>
+<style>
+#list{display:grid;gap:8px;padding:0;margin:0;list-style:none}
+#list button{width:100%;display:grid;grid-template-columns:48px minmax(0,1fr) auto;gap:12px;align-items:center;text-align:left;background:none;border-radius:12px;padding:6px;font-weight:400}
+#list button[aria-current=true]{background:var(--deep)}
+#list img{width:48px;height:64px;object-fit:cover;border-radius:8px;display:block}
+#list b{display:block;font-weight:600}#list small{font-size:14px;color:var(--soft)}
+#list em{font-style:normal;font-size:14px;color:var(--sand);white-space:nowrap}
+</style>
+<h2>Bütün Short'lar</h2><ul id="list"></ul>
+</main>
+<style>footer{background:var(--deep);margin-top:30px;padding-block:4px 34px}footer p{color:var(--soft);font-size:15px;margin-bottom:12px}</style>
+<footer><div class="in"><h2>Kendi videonu yükle</h2><p>Listede olmayan bir video için doğrudan yükleme sayfaları. YouTube’da önce kanalın Alper Atar olduğuna bak.</p><div class="g" id="own"></div></div></footer>
+<script>{
+const $=i=>document.getElementById(i),L=console.warn;
+const P=[
+ ['tiktok','TikTok','snssdk1233://','<circle cx="7" cy="17" r="2.500"/><circle cx="17" cy="15" r="2.500"/><path d="M9.500 17V6l10-2v11"/>'],
+ ['instagram','Instagram','https://www.instagram.com/create/story','<rect x="4" y="4" width="16" height="16" rx="4"/><path d="M4 9h16M9 4l2.500 5M14 4l2.500 5M10.500 12.200v4.600l4-2.300z"/>'],
+ ['facebook','Facebook','https://www.facebook.com/reels/create','<path d="M4 5h16v11h-9l-4 4v-4H4zM12 8v5M9.500 10.500h5"/>'],
+ ['youtube','YouTube','https://studio.youtube.com/channel/UCOiFoq79OIk3k2_QLr6o-VA/videos/upload?d=ud','<path d="M12 16V5M7.500 9.500 12 5l4.500 4.500M4 16v4h16v-4"/>']];
+const ic=s=>`<svg viewBox="0 0 24 24" aria-hidden="true">${s}</svg>`;
+const tg=p=>p[2].startsWith('https')?'target="_blank" rel="noopener"':'target="_top"';
+$('own').innerHTML=P.map(p=>`<a class="k" href="${p[2]}" ${tg(p)}>${ic(p[3])}${p[1]}</a>`).join('');
+let S=[],cur=null,done={},busy=false,blobs={};
+try{done=JSON.parse(localStorage.getItem('done')||'{}')||{}}catch(e){}
+const msg=s=>$('m').textContent=s;
+const day=d=>new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Istanbul'}).format(d);
+const when=s=>{const d=new Date(s.d),n=new Date(),h=new Intl.DateTimeFormat('tr-TR',{timeZone:'Europe/Istanbul',hour:'2-digit',minute:'2-digit'}).format(d).replace(':','.');
+ const g=day(d)==day(n)?'Bugün':day(d)==day(new Date(+n+864e5))?'Yarın':new Intl.DateTimeFormat('tr-TR',{timeZone:'Europe/Istanbul',weekday:'long',day:'numeric',month:'long'}).format(d);return g+' '+h};
+const live=s=>new Date(s.d)<=new Date();
+const fin=s=>['tiktok','instagram'].every(k=>(done[s.id]||{})[k]);
+async function copy(){try{await navigator.clipboard.writeText(cur.x);return true}catch(e){$('x').focus();$('x').select();return false}}
+function marks(){
+ $('ok').innerHTML=P.map(p=>p[0]=='youtube'?`<span>${live(cur)?'Saati geldi':'Planlı'}</span>`:`<button data-k="${p[0]}" aria-pressed="${!!(done[cur.id]||{})[p[0]]}">${(done[cur.id]||{})[p[0]]?'✓ Yüklendi':'Yükledim'}</button>`).join('');
+ [...$('list').children].forEach((li,i)=>{li.querySelector('em').textContent=fin(S[i])?'✓ Bitti':'';li.firstChild.setAttribute('aria-current',S[i]==cur)});
+}
+function show(s){cur=s;$('t').textContent=s.t.replace(/\p{Extended_Pictographic}/gu,'').trim();$('w').textContent="YouTube: "+when(s);$('n').textContent=s.n||'';
+ $('say').textContent=live(s)?'Şimdi diğerlerine yükleyebilirsin.':'YouTube’a otomatik çıkacak. Diğerlerini sen yükle.';
+ $('v').poster='v/'+s.id+'.jpg';$('v').src='v/'+s.id+'.mp4';$('x').value=s.x;
+ $('go').innerHTML=P.map(p=>`<a class="k" data-k="${p[0]}" href="${p[2]}" ${tg(p)}>${ic(p[3])}${p[0]=='youtube'?'YT Studio':p[1]}</a>`).join('');
+ if(!busy)label(blobs[s.id]?'1. Videoyu telefona kaydet (hazır)':'1. Videoyu telefona kaydet');marks()}
+const label=(t,p=0)=>{$('save').lastChild.textContent=t;$('save').firstChild.style.width=p+'%'};
+$('go').onclick=e=>{const a=e.target.closest('a');if(!a)return;
+ if(a.dataset.k)copy().then(ok=>msg((ok?'Yazı kopyalandı, orada yapıştır.':'Yazı kopyalanamadı, aşağıdan elle kopyala.')+(a.dataset.k=='instagram'?' Instagram’da altta Reels’i seç, Hikâye’yi değil.':'')+(a.dataset.k=='tiktok'?' TikTok’ta alttaki + işaretine bas.':'')+(a.dataset.k=='youtube'?' Önce sağ üstte kanalın Alper Atar olduğuna bak. İlk satır başlık, kalanı açıklama. Dikkat: bu Short zaten '+(live(cur)?'yayına girmiş olmalı':'planlı ('+when(cur)+')')+', listede varsa ikinci kez yükleme.':' Bitince “Yükledim”e bas.')))};
+$('ok').onclick=e=>{const b=e.target.closest('button');if(!b)return;const k=b.dataset.k,o={...(done[cur.id]||{})};o[k]=!o[k];done={...done,[cur.id]:o};
+ try{localStorage.setItem('done',JSON.stringify(done))}catch(x){}
+ marks()};
+$('cp').onclick=()=>copy().then(ok=>msg($('cp').textContent=ok?'Kopyalandı':'Kopyalanamadı, yazıyı elle seç')).then(()=>setTimeout(()=>$('cp').textContent='Yazıyı kopyala',2000));
+const file=s=>new File([blobs[s.id]],'SouLBaD '+s.id+'.mp4',{type:'video/mp4'});
+$('save').onclick=async()=>{if(busy)return;const s=cur;busy=true;
+ try{
+  if(!blobs[s.id]){const r=await fetch('v/'+s.id+'.mp4');if(!r.ok)throw Error('net');const R=r.body.getReader(),c=[];let n=0;
+   for(;;){const q=await R.read();if(q.done)break;c.push(q.value);n+=q.value.length;const y=Math.min(99,Math.round(n/s.mb*100));label('Hazırlanıyor %'+y,y)}
+   blobs={[s.id]:new Blob(c,{type:'video/mp4'})}}
+  const f=file(s);
+  if(navigator.canShare&&navigator.canShare({files:[f]})){
+   if(navigator.userActivation&&!navigator.userActivation.isActive)throw{name:'NotAllowedError'};
+   await navigator.share({files:[f]});msg('“Videoyu Kaydet”i seçtiysen video Fotoğraflar’da. TikTok ya da Instagram’ı seçtiysen orada yazıyı yapıştır.')}
+  else{const l=document.createElement('a');l.href=URL.createObjectURL(f);l.download=f.name;l.click();msg('Video indirildi.')}
+ }catch(e){L(e);msg(e.name=='AbortError'?'Vazgeçtin. İstersen tekrar bas.':e.name=='NotAllowedError'?'Video hazır. Kırmızı düğmeye bir kez daha bas.':'Video inmedi. İnternetine bakıp tekrar bas.')}
+ busy=false;label(blobs[cur.id]?'1. Hazır, kaydet ya da paylaş':'1. Videoyu telefona kaydet')};
+$('list').onclick=e=>{const b=e.target.closest('button');if(!b)return;show(S[+b.dataset.i]);scrollTo({top:0,behavior:'smooth'})};
+fetch('shorts.json').then(r=>r.json()).then(j=>{S=j;
+ S.forEach((s,i)=>{const li=document.createElement('li');li.innerHTML=`<button data-i="${i}"><img alt="" loading="lazy" src="v/${encodeURIComponent(s.id)}.jpg"><span><b></b><small></small></span><em></em></button>`;li.querySelector('b').textContent=s.t;li.querySelector('small').textContent=when(s);$('list').append(li)});
+ show(S.find(s=>!fin(s))||S[0]);
+ }).catch(e=>{L(e);$('w').textContent='Liste açılamadı';$('say').textContent='Sayfayı kapatıp yeniden aç.'});
+setInterval(()=>{if(cur)marks()},30000);
+}</script></body></html>
