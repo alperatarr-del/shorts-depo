@@ -123,7 +123,9 @@ $('save').onclick=async()=>{if(busy)return;const s=cur;busy=true;
 $('list').onclick=e=>{const b=e.target.closest('button');if(!b)return;show(S[+b.dataset.i]);scrollTo({top:0,behavior:'smooth'})};
 fetch('shorts.json').then(r=>r.json()).then(j=>{S=j;
  S.forEach((s,i)=>{const li=document.createElement('li');li.innerHTML=`<button data-i="${i}"><img alt="" loading="lazy" src="v/${encodeURIComponent(s.id)}.jpg"><span><b></b><small></small></span><em></em></button>`;li.querySelector('b').textContent=s.t;li.querySelector('small').textContent=when(s);$('list').append(li)});
- show(S.find(s=>!fin(s))||S[0]);
+ const sec=()=>{const l=S.filter(live);return l.filter(s=>!fin(s)).at(-1)||S.find(s=>!live(s))||l.at(-1)||S[0]};
+ show(sec());let son=S.filter(live).length;
+ document.addEventListener('visibilitychange',()=>{const n=S.filter(live).length;if(!document.hidden&&n!=son&&!busy){son=n;show(sec())}});
  }).catch(e=>{L(e);$('w').textContent='Liste açılamadı';$('say').textContent='Sayfayı kapatıp yeniden aç.'});
 setInterval(()=>{if(cur)marks()},30000);
 }</script></body></html>
