@@ -97,7 +97,7 @@ function marks(){
 }
 function show(s){cur=s;$('t').textContent=s.t.replace(/\p{Extended_Pictographic}/gu,'').trim();$('w').textContent="YouTube: "+when(s);$('n').textContent=s.n||'';
  $('say').textContent=live(s)?'Şimdi diğerlerine yükleyebilirsin.':'YouTube’a otomatik çıkacak. Diğerlerini sen yükle.';
- $('v').poster='v/'+s.id+'.jpg';$('v').src='v/'+s.id+'.mp4';$('x').value=s.x;
+ $('v').poster='v/'+s.id+'.jpg';$('v').src='v/'+s.id+(s.u?'-k':'')+'.mp4';$('x').value=s.x;
  $('go').innerHTML=P.map(p=>`<a class="k" data-k="${p[0]}" href="${p[2]}" ${tg(p)}>${ic(p[3])}${p[0]=='youtube'?'YT Studio':p[1]}</a>`).join('');
  if(!busy)label(blobs[s.id]?'1. Videoyu telefona kaydet (hazır)':'1. Videoyu telefona kaydet');marks()}
 const label=(t,p=0)=>{$('save').lastChild.textContent=t;$('save').firstChild.style.width=p+'%'};
@@ -110,7 +110,7 @@ $('cp').onclick=()=>copy().then(ok=>msg($('cp').textContent=ok?'Kopyalandı':'Ko
 const file=s=>new File([blobs[s.id]],'SouLBaD '+s.id+'.mp4',{type:'video/mp4'});
 $('save').onclick=async()=>{if(busy)return;const s=cur;busy=true;
  try{
-  if(!blobs[s.id]){const r=await fetch('v/'+s.id+'.mp4');if(!r.ok)throw Error('net');const R=r.body.getReader(),c=[];let n=0;
+  if(!blobs[s.id]){const r=await fetch((s.u||'v/')+s.id+'.mp4');if(!r.ok)throw Error('net');const R=r.body.getReader(),c=[];let n=0;
    for(;;){const q=await R.read();if(q.done)break;c.push(q.value);n+=q.value.length;const y=Math.min(99,Math.round(n/s.mb*100));label('Hazırlanıyor %'+y,y)}
    blobs={[s.id]:new Blob(c,{type:'video/mp4'})}}
   const f=file(s);
